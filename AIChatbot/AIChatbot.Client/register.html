@@ -1,0 +1,233 @@
+﻿```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Create Account - AI Chatbot</title>
+
+    <link
+        rel="stylesheet"
+        href="register.css">
+
+</head>
+
+<body>
+
+    <main class="register-page">
+
+        <div class="register-card">
+
+            <!-- BRAND -->
+
+            <div class="brand">
+
+                <div class="brand-icon">
+                    AI
+                </div>
+
+                <span class="brand-name">
+                    AI Chatbot
+                </span>
+
+            </div>
+
+
+            <!-- HEADING -->
+
+            <div class="register-heading">
+
+                <h1>
+                    Create your account
+                </h1>
+
+                <p>
+                    Sign up to start chatting with AI.
+                </p>
+
+            </div>
+
+
+            <!-- MESSAGE -->
+
+            <div
+                id="message"
+                class="message"
+                hidden>
+            </div>
+
+
+            <!-- REGISTER FORM -->
+
+            <form
+                id="registerForm"
+                novalidate>
+
+
+                <!-- NAME -->
+
+                <div class="form-group">
+
+                    <label for="name">
+                        Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your name"
+                        autocomplete="name"
+                        required>
+
+                    <small
+                        id="nameError"
+                        class="field-error">
+                    </small>
+
+                </div>
+
+
+                <!-- EMAIL -->
+
+                <div class="form-group">
+
+                    <label for="email">
+                        Email
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        autocomplete="email"
+                        required>
+
+                    <small
+                        id="emailError"
+                        class="field-error">
+                    </small>
+
+                </div>
+
+
+                <!-- PASSWORD -->
+
+                <div class="form-group">
+
+                    <label for="password">
+                        Password
+                    </label>
+
+                    <div class="password-wrapper">
+
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Create a password"
+                            autocomplete="new-password"
+                            required>
+
+                        <button
+                            type="button"
+                            class="password-toggle"
+                            data-target="password">
+
+                            Show
+
+                        </button>
+
+                    </div>
+
+                    <small
+                        id="passwordError"
+                        class="field-error">
+                    </small>
+
+                </div>
+
+
+                <!-- CONFIRM PASSWORD -->
+
+                <div class="form-group">
+
+                    <label for="confirmPassword">
+                        Confirm password
+                    </label>
+
+                    <div class="password-wrapper">
+
+                        <input
+                            type="password"
+                            id="confirmPassword"
+                            name="confirmPassword"
+                            placeholder="Confirm your password"
+                            autocomplete="new-password"
+                            required>
+
+                        <button
+                            type="button"
+                            class="password-toggle"
+                            data-target="confirmPassword">
+
+                            Show
+
+                        </button>
+
+                    </div>
+
+                    <small
+                        id="confirmPasswordError"
+                        class="field-error">
+                    </small>
+
+                </div>
+
+
+                <!-- REGISTER BUTTON -->
+
+                <button
+                    type="submit"
+                    id="registerBtn"
+                    class="register-btn">
+
+                    Create account
+
+                </button>
+
+            </form>
+
+
+            <!-- LOGIN -->
+
+            <div class="login-link">
+
+                <span>
+                    Already have an account?
+                </span>
+
+                <a href="login.html">
+                    Log in
+                </a>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <script src="register.js"></script>
+
+</body>
+
+</html>
+```
